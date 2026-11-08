@@ -16,7 +16,7 @@
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div style="overflow-x: auto; white-space: nowrap; padding: 10px 0;">
 
@@ -26,9 +26,9 @@ NONE NOW
 
 ---
 
-## ✨ Features
+## Features
 
-### 🚀 Core Capabilities
+### Core Capabilities
 
 | Feature                             | Description                                                                      |
 | ----------------------------------- | -------------------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ NONE NOW
 
 ---
 
-### 🧪 Scientific Calculator
+### Scientific Calculator
 
 - Switch between **Basic** and **Scientific** keypad modes
 - Evaluate arithmetic, brackets, powers, roots, percentages, and factorials
@@ -50,7 +50,7 @@ NONE NOW
 
 ---
 
-### 🎬 Function Graphing
+### Function Graphing
 
 - Plot expressions such as `sin(x)` and `x^2 - 4` on an interactive canvas
 - Drag to pan and use pinch gestures to zoom around the graph
@@ -60,7 +60,7 @@ NONE NOW
 
 ---
 
-### 📂 3D Formula Models
+### 3D Formula Models
 
 - Build formula surfaces by entering `z = f(x, y)` expressions
 - Drag to rotate the model and pinch to zoom the camera
@@ -70,7 +70,7 @@ NONE NOW
 
 ---
 
-### 🌐 Local Mathematical Python
+### Local Mathematical Python
 
 - Built-in **Python Workbench** for local mathematical code
 - Runs safe mathematical Python code directly on the device
@@ -79,7 +79,7 @@ NONE NOW
 
 ---
 
-### 🎨 Personalization
+### Personalization
 
 | Option                        | Details                                                                 |
 | ----------------------------- | ----------------------------------------------------------------------- |
@@ -91,7 +91,7 @@ NONE NOW
 
 ---
 
-### 📱 Interface Highlights
+### Interface Highlights
 
 - Dedicated workspaces for Calculator, Graph, 3D Model, Python, History, and Settings
 - Rounded Material 3 controls with responsive layouts for different screen sizes
@@ -100,7 +100,7 @@ NONE NOW
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 | Requirement | Minimum Version          |
 | ----------- | ------------------------ |
@@ -110,7 +110,7 @@ NONE NOW
 
 ---
 
-## 📦 Installation
+## Installation
 
 [<img src="https://raw.githubusercontent.com/BugeStudioTeam/Buge-App-Manager/refs/heads/main/images/README/Release/get-it-on-github.svg"
     alt="Get it on GitHub"
@@ -120,21 +120,27 @@ NONE NOW
 
 ---
 
-## 🌐 Supported Languages
+## Supported Languages
 
 - English - en
-- 中文 - zh
-- Español - es
+  
 - Français - fr
-- 日本語 - ja
-- 한국어 - ko
+
 - Deutsch - de
+
+- Español - es
+
+- 中文 - zh
+  
+- 日本語 - ja
+  
+- 한국어 - ko
 
 > [If you'd like to request support for a specific language, please open an issue and let us know](https://github.com/BugeStudioTeam/Buge-Calculator/issues)
 
 ---
 
-## 🔒 Privacy
+## Privacy
 
 | Aspect                              | Details                                                                 |
 | ----------------------------------- | ----------------------------------------------------------------------- |
@@ -146,7 +152,7 @@ NONE NOW
 
 ---
 
-## ⭐ Star History
+## Star History
 
 <a href="https://www.star-history.com/?repos=BugeStudioTeam%2FBuge-Calculator&type=date&legend=top-left">
  <picture>
@@ -158,6 +164,6 @@ NONE NOW
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **GNU General Public License v3.0**.
