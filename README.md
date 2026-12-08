@@ -112,9 +112,9 @@ NONE NOW
 
 ## Installation
 
-[<img src="https://raw.githubusercontent.com/BugeStudioTeam/Buge-App-Manager/refs/heads/main/images/README/Release/get-it-on-github.svg"
+[<img src="https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/refs/heads/main/images/README/Release/get-it-on-github.svg"
     alt="Get it on GitHub"
-    height="80">](https://github.com/BugeStudioTeam/Buge-Calculator/releases)[<img src="https://raw.githubusercontent.com/BugeStudioTeam/Buge-App-Manager/refs/heads/main/images/README/Release/get-it-on-telegram.svg"
+    height="80">](https://github.com/BugeStudioTeam/Buge-Calculator/releases)[<img src="https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculatorrefs/heads/main/images/README/Release/get-it-on-telegram.svg"
  alt="Get it on Telegram"
  height="80">](https://t.me/bugestudio)
 
